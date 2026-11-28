@@ -50,10 +50,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/krish-mehta-01/LeetCode/tree/master/0268-missing-number) |
+| [0342-power-of-four](https://github.com/krish-mehta-01/LeetCode/tree/master/0342-power-of-four) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/krish-mehta-01/LeetCode/tree/master/0268-missing-number) |
+| [0342-power-of-four](https://github.com/krish-mehta-01/LeetCode/tree/master/0342-power-of-four) |
 ## Linked List
 |  |
 | ------- |
@@ -82,4 +84,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/krish-mehta-01/LeetCode/tree/master/0101-symmetric-tree) |
+## Recursion
+|  |
+| ------- |
+| [0342-power-of-four](https://github.com/krish-mehta-01/LeetCode/tree/master/0342-power-of-four) |
 <!---LeetCode Topics End-->
