@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0088-merge-sorted-array](https://github.com/krish-mehta-01/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/krish-mehta-01/LeetCode/tree/master/0136-single-number) |
+| [0217-contains-duplicate](https://github.com/krish-mehta-01/LeetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/krish-mehta-01/LeetCode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/krish-mehta-01/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/krish-mehta-01/LeetCode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -16,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/krish-mehta-01/LeetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/krish-mehta-01/LeetCode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/krish-mehta-01/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/krish-mehta-01/LeetCode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -26,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0088-merge-sorted-array](https://github.com/krish-mehta-01/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/krish-mehta-01/LeetCode/tree/master/0148-sort-list) |
+| [0217-contains-duplicate](https://github.com/krish-mehta-01/LeetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/krish-mehta-01/LeetCode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/krish-mehta-01/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/krish-mehta-01/LeetCode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
