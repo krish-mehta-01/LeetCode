@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/krish-mehta-01/LeetCode/tree/master/0035-search-insert-position) |
 | [0088-merge-sorted-array](https://github.com/krish-mehta-01/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/krish-mehta-01/LeetCode/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/krish-mehta-01/LeetCode/tree/master/0217-contains-duplicate) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/krish-mehta-01/LeetCode/tree/master/0035-search-insert-position) |
 | [0268-missing-number](https://github.com/krish-mehta-01/LeetCode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/krish-mehta-01/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 ## Math
