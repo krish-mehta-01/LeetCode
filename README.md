@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/krish-mehta-01/LeetCode/tree/master/0070-climbing-stairs) |
 | [0268-missing-number](https://github.com/krish-mehta-01/LeetCode/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/krish-mehta-01/LeetCode/tree/master/0342-power-of-four) |
 ## Bit Manipulation
@@ -116,4 +117,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/krish-mehta-01/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/krish-mehta-01/LeetCode/tree/master/0070-climbing-stairs) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/krish-mehta-01/LeetCode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
