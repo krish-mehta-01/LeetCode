@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/krish-mehta-01/LeetCode/tree/master/0035-search-insert-position) |
 | [0088-merge-sorted-array](https://github.com/krish-mehta-01/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/krish-mehta-01/LeetCode/tree/master/0136-single-number) |
+| [0149-max-points-on-a-line](https://github.com/krish-mehta-01/LeetCode/tree/master/0149-max-points-on-a-line) |
 | [0217-contains-duplicate](https://github.com/krish-mehta-01/LeetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/krish-mehta-01/LeetCode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/krish-mehta-01/LeetCode/tree/master/0349-intersection-of-two-arrays) |
@@ -18,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0149-max-points-on-a-line](https://github.com/krish-mehta-01/LeetCode/tree/master/0149-max-points-on-a-line) |
 | [0217-contains-duplicate](https://github.com/krish-mehta-01/LeetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/krish-mehta-01/LeetCode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/krish-mehta-01/LeetCode/tree/master/0349-intersection-of-two-arrays) |
@@ -60,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/krish-mehta-01/LeetCode/tree/master/0070-climbing-stairs) |
+| [0149-max-points-on-a-line](https://github.com/krish-mehta-01/LeetCode/tree/master/0149-max-points-on-a-line) |
 | [0268-missing-number](https://github.com/krish-mehta-01/LeetCode/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/krish-mehta-01/LeetCode/tree/master/0342-power-of-four) |
 ## Bit Manipulation
@@ -125,4 +128,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/krish-mehta-01/LeetCode/tree/master/0070-climbing-stairs) |
+## Geometry
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/krish-mehta-01/LeetCode/tree/master/0149-max-points-on-a-line) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/krish-mehta-01/LeetCode/tree/master/0149-max-points-on-a-line) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/krish-mehta-01/LeetCode/tree/master/0149-max-points-on-a-line) |
 <!---LeetCode Topics End-->
