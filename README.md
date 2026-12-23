@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/krish-mehta-01/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/krish-mehta-01/LeetCode/tree/master/0125-valid-palindrome) |
 | [0168-excel-sheet-column-title](https://github.com/krish-mehta-01/LeetCode/tree/master/0168-excel-sheet-column-title) |
+| [2243-calculate-digit-sum-of-a-string](https://github.com/krish-mehta-01/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Binary Search
 |  |
 | ------- |
@@ -157,4 +158,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/krish-mehta-01/LeetCode/tree/master/0141-linked-list-cycle) |
+## Simulation
+|  |
+| ------- |
+| [2243-calculate-digit-sum-of-a-string](https://github.com/krish-mehta-01/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
 <!---LeetCode Topics End-->
