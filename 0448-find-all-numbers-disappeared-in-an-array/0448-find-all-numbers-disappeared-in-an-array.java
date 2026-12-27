@@ -1,17 +1,21 @@
 class Solution {
     public List<Integer> findDisappearedNumbers(int[] nums) {
         int n = nums.length;
-        for (int i = 0; i < n; i++) {
-            int val = nums[i];
-            int idx = (val < 0 ? -val : val) - 1;
-            if (nums[idx] > 0) {
-                nums[idx] = -nums[idx];
+        int i = 0;
+        while (i < n) {
+            int correctIdx = nums[i] - 1;
+            if (nums[i] != nums[correctIdx]) {
+                int tmp = nums[i];
+                nums[i] = nums[correctIdx];
+                nums[correctIdx] = tmp;
+            } else {
+                i++;
             }
         }
 
-        List<Integer> res = new ArrayList<>(n / 4 + 1);
-        for (int i = 0; i < n; i++) {
-            if (nums[i] > 0) {
+        List<Integer> res = new ArrayList<>();
+        for (i = 0; i < n; i++) {
+            if (nums[i] != i + 1) {
                 res.add(i + 1);
             }
         }
