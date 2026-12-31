@@ -1,6 +1,6 @@
 class Solution {
     public boolean isValid(String s) {
-        Stack <Character> stack = new Stack<>();
+        Stack <Character> stack = new Stack<Character>();
         for (char ch: s.toCharArray()){
             if(ch=='(' || ch=='['|| ch=='{'){
                 stack.push(ch);
